@@ -1,5 +1,9 @@
 package validate
 
+import (
+	"context"
+)
+
 type Validator interface {
-	Validate(any) error
+	Validate(context.Context, any) error
 }
